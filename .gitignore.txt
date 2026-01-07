@@ -1,0 +1,10 @@
+Data/
+Outputs/
+*.csv
+*.parquet
+*.joblib
+*.pkl
+*.h5
+.env
+__pycache__/
+dist/
