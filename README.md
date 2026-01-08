@@ -9,6 +9,7 @@
 - Analysis
 - Evaluation
 - Libraries
+- Tools
 
 # Business Problem
 Schuh’s digital marketing and e-commerce teams require deep insight into:
@@ -65,8 +66,13 @@ KPIs tracked:
 - Funnel drop-off percentage
 - Conversion performance by device and source
 
-# Libraries / Tools
-- Power BI
-- Looker Studio
+# Libraries 
 - pandas
 - numpy
+  
+# Tools
+- Power BI
+- Looker Studio
+- Jupyter Notebook
+- Git & GitHub
+
